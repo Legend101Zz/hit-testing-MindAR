@@ -15,3 +15,7 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 ### 2023-11-29
 - Pin the error message so the ordering holds across runs.
 - Correct the cache key so the old behaviour stays reachable behind the same flag.
+
+### 2023-12-02
+- Validate the state reset so the message is written once and read by everyone.
+- Harden the dependency version so the slow path is only taken when it is needed.
