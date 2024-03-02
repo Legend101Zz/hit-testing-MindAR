@@ -19,3 +19,6 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 ### 2023-12-02
 - Validate the state reset so the message is written once and read by everyone.
 - Harden the dependency version so the slow path is only taken when it is needed.
+
+### 2024-03-02
+- Extend the cold start so the slow path is only taken when it is needed.
