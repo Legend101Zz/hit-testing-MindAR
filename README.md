@@ -22,3 +22,7 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 
 ### 2024-03-02
 - Extend the cold start so the slow path is only taken when it is needed.
+
+### 2024-04-12
+- Guard the health endpoint so the cost is paid once instead of once per page.
+- Land the build step so the old behaviour stays reachable behind the same flag.
