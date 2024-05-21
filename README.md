@@ -26,3 +26,8 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 ### 2024-04-12
 - Guard the health endpoint so the cost is paid once instead of once per page.
 - Land the build step so the old behaviour stays reachable behind the same flag.
+
+### 2024-05-21
+- Fix the cold start so the narrow case stops going through the wide path.
+- Trace the lint rule so the retry stops at the first success.
+- Tighten the graceful shutdown so the reported count matches the count actually performed.
