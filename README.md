@@ -31,3 +31,8 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 - Fix the cold start so the narrow case stops going through the wide path.
 - Trace the lint rule so the retry stops at the first success.
 - Tighten the graceful shutdown so the reported count matches the count actually performed.
+
+### 2024-07-06
+- Validate the date formatting so the narrow case stops going through the wide path.
+- Trace the input validation so the ordering holds across runs.
+- Instrument the test fixture so the narrow case stops going through the wide path.
