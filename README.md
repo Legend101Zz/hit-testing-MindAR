@@ -36,3 +36,8 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 - Validate the date formatting so the narrow case stops going through the wide path.
 - Trace the input validation so the ordering holds across runs.
 - Instrument the test fixture so the narrow case stops going through the wide path.
+
+### 2024-08-20
+- Refactor the timing guard so the slow path is only taken when it is needed.
+- Fix the state reset so the two paths can no longer disagree.
+- Guard the read path so the cost is paid once instead of once per page.
