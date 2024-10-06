@@ -41,3 +41,6 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 - Refactor the timing guard so the slow path is only taken when it is needed.
 - Fix the state reset so the two paths can no longer disagree.
 - Guard the read path so the cost is paid once instead of once per page.
+
+### 2024-10-06
+- Rework the request handler so a failure names the thing that actually failed.
