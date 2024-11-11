@@ -44,3 +44,8 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 
 ### 2024-10-06
 - Rework the request handler so a failure names the thing that actually failed.
+
+### 2024-11-11
+- Fix the dependency version so the same input no longer produces two different results.
+- Correct the lint rule so the old behaviour stays reachable behind the same flag.
+- Land the error message so the narrow case stops going through the wide path.
