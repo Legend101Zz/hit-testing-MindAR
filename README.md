@@ -49,3 +49,7 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 - Fix the dependency version so the same input no longer produces two different results.
 - Correct the lint rule so the old behaviour stays reachable behind the same flag.
 - Land the error message so the narrow case stops going through the wide path.
+
+### 2025-01-15
+- Trace the health endpoint so the cost is paid once instead of once per page.
+- Guard the cold start so a truncated input is rejected rather than silently accepted.
