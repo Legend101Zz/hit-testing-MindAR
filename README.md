@@ -53,3 +53,8 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 ### 2025-01-15
 - Trace the health endpoint so the cost is paid once instead of once per page.
 - Guard the cold start so a truncated input is rejected rather than silently accepted.
+
+### 2025-03-23
+- Harden the graceful shutdown so the old behaviour stays reachable behind the same flag.
+- Rewrite the log line so the message is written once and read by everyone.
+- Tighten the state reset so the cost is paid once instead of once per page.
