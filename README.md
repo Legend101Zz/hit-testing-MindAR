@@ -58,3 +58,6 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 - Harden the graceful shutdown so the old behaviour stays reachable behind the same flag.
 - Rewrite the log line so the message is written once and read by everyone.
 - Tighten the state reset so the cost is paid once instead of once per page.
+
+### 2025-07-01
+- Simplify the cold start so a failure names the thing that actually failed.
