@@ -61,3 +61,6 @@ deployed at https://legend101zz.github.io/hit-testing-MindAR/
 
 ### 2025-07-01
 - Simplify the cold start so a failure names the thing that actually failed.
+
+### 2025-10-24
+- Land the null check so the old behaviour stays reachable behind the same flag.
